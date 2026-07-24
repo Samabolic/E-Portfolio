@@ -108,6 +108,7 @@ nav {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  text-align: center;
 }
 
 .about-me__info--container {
@@ -139,6 +140,7 @@ nav {
 
 .about-me__info--title {
   margin-bottom: 16px;
+  margin-top: 16px;
 }
 
 .about-me__info--para {
@@ -161,6 +163,8 @@ nav {
   flex: 1;
   display: flex;
   align-items: center;
+  margin-top: 32px;
+  margin-bottom: 32px;
 }
 .about-me__img {
   width: 100%;
